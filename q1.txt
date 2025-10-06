@@ -1,0 +1,7 @@
+q1
+
+location
+startMessage
+endMessage
+letterChange
+isPartySafe
